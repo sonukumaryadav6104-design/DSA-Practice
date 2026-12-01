@@ -41,3 +41,31 @@ class Solution {
         return (a / gcd(a, b)) * b;
     }
 }
+
+// Brute force :
+// Tc : O(answers); Gives tle 
+// class Solution {
+//     public int nthUglyNumber(int n, int a, int b, int c) {
+        
+
+//         int ans = 0;
+//         int ugly_number = 0 ;
+        
+//         int i = 2;
+
+//         while(ugly_number!=n){
+           
+//            if(i%a == 0 || i%b == 0 || i%c ==0){
+//             ugly_number++;
+//            }
+           
+
+//            if(ugly_number == n){
+//             ans = i;
+//             break;
+//            }
+//            i++;
+//         }
+//       return ans;
+//     }
+// }
