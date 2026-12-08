@@ -26,9 +26,7 @@ class Solution {
 
             long leftAvg = prefixsum[i] / (i + 1);
 
-            long rightAvg = (i == n - 1)
-                ? 0
-                : suffixsum[i + 1] / (n - i - 1);
+            long rightAvg = (i == n - 1) ? 0 : suffixsum[i + 1] / (n - i - 1);
 
             long average = Math.abs(leftAvg - rightAvg);
 
