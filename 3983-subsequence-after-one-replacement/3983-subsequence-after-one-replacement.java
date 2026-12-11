@@ -10,7 +10,7 @@ class Solution {
         int[] prefix = new int[n];
         int[] suffix = new int[n];
 
-        // Prefix: earliest matching positions
+     
         int j = 0;
 
         for (int i = 0; i < n; i++) {
@@ -24,7 +24,7 @@ class Solution {
             if (j < m) j++;
         }
 
-        // Suffix: latest matching positions
+        
         j = m - 1;
 
         for (int i = n - 1; i >= 0; i--) {
@@ -38,7 +38,7 @@ class Solution {
             if (j >= 0) j--;
         }
 
-        // Try replacing each character
+        
         for (int i = 0; i < n; i++) {
 
             int left = (i == 0) ? -1 : prefix[i - 1];
