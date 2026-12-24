@@ -225,6 +225,7 @@
 | ------- |
 | [0012-integer-to-roman](https://github.com/sonukumaryadav6104-design/DSA-Practice/tree/master/0012-integer-to-roman) |
 | [0292-nim-game](https://github.com/sonukumaryadav6104-design/DSA-Practice/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/sonukumaryadav6104-design/DSA-Practice/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sonukumaryadav6104-design/DSA-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sonukumaryadav6104-design/DSA-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/sonukumaryadav6104-design/DSA-Practice/tree/master/0836-rectangle-overlap) |
@@ -741,6 +742,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/sonukumaryadav6104-design/DSA-Practice/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/sonukumaryadav6104-design/DSA-Practice/tree/master/0319-bulb-switcher) |
 ## Game Theory
 |  |
 | ------- |
