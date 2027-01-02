@@ -3,7 +3,9 @@ class Solution {
         int n = s.length();
         List<Integer> li =new ArrayList<>();
         for(int i = 0;i < n;i++){
+
             if (Character.isDigit(s.charAt(i))) {
+                
                 int ch = s.charAt(i) - '0';
 
                 if(!li.contains(ch)){
